@@ -238,7 +238,7 @@ export default function App() {
         role="navigation"
         aria-label="Navegación principal"
       >
-        <div className="max-w-7xl mx-auto px-6 py-3">
+        <div className="max-w-100xl mx-auto px-6 py-3">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <motion.a
