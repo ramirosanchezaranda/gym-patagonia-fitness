@@ -469,9 +469,9 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
           >
-            ENTRENÁ
+            GYM
             <br />
-            <span style={{ color: "#e8601a" }}>FUERTE</span>
+            <span style={{ color: "#e8601a" }}>PATAGONIA FITNESS</span>
           </motion.h1>
 
           <motion.p
