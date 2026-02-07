@@ -130,6 +130,32 @@ export default function App() {
           border: 3px solid var(--clr-white);
           cursor: pointer;
           transition: transform 0.15s, box-shadow 0.15s;
+          position: relative;
+          overflow: hidden;
+        }
+        .btn-brutal::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: -150%;
+          width: 150%;
+          height: 100%;
+          background: linear-gradient(90deg, 
+            transparent 0%, 
+            rgba(255, 255, 255, 0.6) 35%, 
+            rgba(255, 255, 255, 1) 50%, 
+            rgba(255, 255, 255, 0.6) 65%, 
+            transparent 100%);
+          transform: skewX(-20deg);
+          transition: none;
+        }
+        .btn-brutal:hover::before,
+        .btn-brutal:active::before {
+          animation: flash 0.5s ease-out;
+        }
+        @keyframes flash {
+          0% { left: -150%; }
+          100% { left: 150%; }
         }
         .btn-brutal:hover {
           transform: translate(-3px, -3px);
@@ -141,6 +167,12 @@ export default function App() {
         .btn-brutal:focus-visible {
           outline: 3px solid var(--clr-orange-light);
           outline-offset: 3px;
+        }
+        
+        /* Ensure text stays on top */
+        .btn-brutal > * {
+          position: relative;
+          z-index: 1;
         }
 
         .btn-primary {
@@ -694,17 +726,18 @@ export default function App() {
       {/* ─── CONTACT ─── */}
       <section
         id="contacto"
-        className="py-12 sm:py-20 px-4 sm:px-6 relative z-10"
+        className="py-12 sm:py-20 relative z-10"
         style={{ backgroundColor: "#0e0e0e", marginBottom: "1%", marginTop: "5%" }}
       >
-        <div style={{ width: "90%", maxWidth: "80vw", margin: "0 auto" }}>
+        <div className="px-4 sm:px-6" style={{ maxWidth: "80rem", margin: "0 auto" }}>
           <motion.div
             style={{
               backgroundColor: "#e8601a",
               border: "3px solid #fefefe",
-              padding: "clamp(2rem, 4vw, 3.5rem)",
+              padding: "1.5rem",
               boxShadow: "10px 10px 0 0 #000",
               width: "100%",
+              boxSizing: "border-box",
             }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -713,10 +746,10 @@ export default function App() {
             <h2
               style={{
                 fontFamily: "var(--font-display)",
-                fontSize: "clamp(3rem, 8vw, 6rem)",
+                fontSize: "clamp(2.5rem, 8vw, 6rem)",
                 color: "#0e0e0e",
                 marginTop: "1px",
-                marginBottom: "1px",
+                marginBottom: "clamp(1rem, 3vw, 2rem)",
                 lineHeight: 1,
                 textAlign: "center",
               }}
@@ -724,7 +757,7 @@ export default function App() {
               CONTACTO
             </h2>
 
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="grid md:grid-cols-2 gap-4 md:gap-6">
               {/* Left column */}
               <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
                 {contactInfo.map((item, i) => (
