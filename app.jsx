@@ -74,10 +74,10 @@ export default function App() {
       href: "https://wa.me/542804290520",
     },
     {
-      icon: "📞",
-      label: "TELÉFONO",
-      value: "280 429 0520",
-      href: "tel:+542804290520",
+      icon: "📷",
+      label: "INSTAGRAM",
+      value: "@gym_patagonia_fitness",
+      href: "https://www.instagram.com/gym_patagonia_fitness/",
     },
   ];
 
