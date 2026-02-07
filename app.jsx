@@ -8,9 +8,9 @@ function cn(...c) {
 /* ─── Section divider ─── */
 function BrutalDivider() {
   return (
-    <div className="w-full flex items-center gap-4 py-2 px-6 max-w-10xl mx-auto">
+    <div className="w-full flex items-center gap-2 py-2 px-6 max-w-100xl h-20 mx-auto">
       <div className="flex-1 h-1 bg-[#fefefe]" />
-      <div className="w-4 h-4 bg-[#ff6b35] rotate-45 border-2 border-[#fefefe]" />
+      <div className="w-7 h-7 bg-[#ff6b35] rotate-45 border-2 border-[#fefefe]" />
       <div className="flex-1 h-1 bg-[#fefefe]" />
     </div>
   );
@@ -540,7 +540,8 @@ export default function App() {
                 fontFamily: "var(--font-display)",
                 fontSize: "clamp(3rem, 8vw, 6rem)",
                 lineHeight: 90 / 60,
-                marginBottom: "3 rem",
+                marginTop: "1%",
+                marginBottom: "1%",
               }}
             >
               ELEGÍ TU <span style={{ color: "#e8601a" }}>PLAN</span>
@@ -550,14 +551,14 @@ export default function App() {
                 fontFamily: "var(--font-display)",
                 fontSize: "clamp(1rem, 2vw, 3rem)",
                 lineHeight: 90 / 60,
-                marginBottom: "6 rem",
+                marginBottom: "2%",
               }}
             >
               Sin contratos largos. Sin letra chica.
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+          <div className="grid md:grid-cols-3 gap-6 lg:gap-8 ">
             {plans.map((plan, i) => (
               <motion.div
                 key={plan.name}
@@ -694,7 +695,7 @@ export default function App() {
       <section
         id="contacto"
         className="py-12 sm:py-20 px-4 sm:px-6 relative z-10"
-        style={{ backgroundColor: "#0e0e0e" }}
+        style={{ backgroundColor: "#0e0e0e", marginBottom: "1%", marginTop: "5%" }}
       >
         <div style={{ width: "90%", maxWidth: "80vw", margin: "0 auto" }}>
           <motion.div
@@ -714,7 +715,8 @@ export default function App() {
                 fontFamily: "var(--font-display)",
                 fontSize: "clamp(3rem, 8vw, 6rem)",
                 color: "#0e0e0e",
-                marginBottom: "2rem",
+                marginTop: "1px",
+                marginBottom: "1px",
                 lineHeight: 1,
                 textAlign: "center",
               }}
@@ -928,7 +930,7 @@ export default function App() {
         }}
         role="contentinfo"
       >
-        <div className="max-w-7xl mx-auto">
+        <div className="w-9/15 mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
               <div
@@ -981,7 +983,22 @@ export default function App() {
                 textAlign: "center",
               }}
             >
-              © 2026 GYM PATAGONIA FITNESS — TODOS LOS DERECHOS RESERVADOS
+              © 2026 GYM PATAGONIA FITNESS — TODOS LOS DERECHOS RESERVADOS - Creado por{" "}
+              <a
+                href="https://etercore.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  color: "#e8601a",
+                  textDecoration: "none",
+                  fontWeight: 700,
+                  transition: "color 0.2s",
+                }}
+                onMouseEnter={(e) => (e.target.style.color = "#ff8c42")}
+                onMouseLeave={(e) => (e.target.style.color = "#e8601a")}
+              >
+                eterCore
+              </a>
             </div>
           </div>
         </div>
