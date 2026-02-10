@@ -76,8 +76,8 @@ export default function App() {
     {
       icon: "📷",
       label: "INSTAGRAM",
-      value: "@gym_patagonia_fitness",
-      href: "https://www.instagram.com/gym_patagonia_fitness/",
+      value: "@gym_Saiyans_fitness",
+      href: "https://www.instagram.com/gym_Saiyans_fitness/",
     },
   ];
 
@@ -279,7 +279,7 @@ export default function App() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.15 }}
-              aria-label="Gym Patagonia Fitness - Inicio"
+              aria-label="Gym Saiyans Fitness - Inicio"
               style={{ textDecoration: "none" }}
             >
               <div
@@ -304,7 +304,7 @@ export default function App() {
                     lineHeight: 1,
                   }}
                 >
-                  GYM PATAGONIA
+                  GYM Saiyans
                 </div>
                 <div
                   className="display-font"
@@ -503,7 +503,7 @@ export default function App() {
           >
             GYM
             <br />
-            <span style={{ color: "#e8601a" }}>PATAGONIA FITNESS</span>
+            <span style={{ color: "#e8601a" }}>Saiyans FITNESS</span>
           </motion.h1>
 
           <motion.p
@@ -903,7 +903,7 @@ export default function App() {
                   }}
                 >
                   <iframe
-                    title="Ubicación de Gym Patagonia Fitness"
+                    title="Ubicación de Gym Saiyans Fitness"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2899.123!2d-65.0505!3d-42.7692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDQ2JzA5LjEiUyA2NcKwMDMnMDEuOCJX!5e0!3m2!1ses-419!2sar!4v1700000000000"
                     width="100%"
                     height="200"
@@ -992,7 +992,7 @@ export default function App() {
                     letterSpacing: "0.04em",
                   }}
                 >
-                  GYM PATAGONIA FITNESS
+                  GYM Saiyans FITNESS
                 </div>
                 <div
                   style={{
@@ -1016,7 +1016,7 @@ export default function App() {
                 textAlign: "center",
               }}
             >
-              © 2026 GYM PATAGONIA FITNESS — TODOS LOS DERECHOS RESERVADOS - Creado por{" "}
+              © 2026 GYM Saiyans FITNESS — TODOS LOS DERECHOS RESERVADOS - Creado por{" "}
               <a
                 href="https://etercore.com"
                 target="_blank"

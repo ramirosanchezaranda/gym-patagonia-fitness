@@ -1,8 +1,8 @@
-# GymPatagonia – Copilot Instructions
+# GymSaiyans – Copilot Instructions
 
 ## Project Overview
 
-Single-page landing site for **Patagonia Fitness**, a gym in Puerto Madryn, Argentina. The entire app lives in one file: `app.jsx` (~1150 lines). There is no build tool, package.json, or bundler configured yet — the file is a self-contained React component tree.
+Single-page landing site for **Saiyans Fitness**, a gym in Puerto Madryn, Argentina. The entire app lives in one file: `app.jsx` (~1150 lines). There is no build tool, package.json, or bundler configured yet — the file is a self-contained React component tree.
 
 ## Tech Stack & Dependencies
 
