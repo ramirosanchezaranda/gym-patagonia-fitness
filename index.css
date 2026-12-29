@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* .btn-brutal define su propio display y le gana a la clase hidden. */
+@media (max-width: 639px) {
+  .btn-brutal.hidden-on-phone { display: none; }
+}
