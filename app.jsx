@@ -1018,7 +1018,7 @@ export default function App() {
             >
               © 2026 GYM Saiyans FITNESS — TODOS LOS DERECHOS RESERVADOS - Creado por{" "}
               <a
-                href="https://etercore.com"
+                href="https://etercore.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
