@@ -98,9 +98,9 @@ export default function App() {
           --font-body: 'DM Sans', sans-serif;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
+        html { overflow-x: clip; }
         body {
+          overflow-x: clip;
           background-color: var(--clr-bg) !important;
           color: var(--clr-white) !important;
           font-family: var(--font-body);
@@ -294,7 +294,7 @@ export default function App() {
               >
                 GP
               </div>
-              <div className="hidden md:block leading-none">
+              <div className="hidden lg:block leading-none">
                 <div
                   className="display-font"
                   style={{
@@ -321,7 +321,7 @@ export default function App() {
             </motion.a>
 
             {/* Desktop links */}
-            <div className="hidden md:flex items-center gap-8">
+            <div className="hidden md:flex items-center gap-5 lg:gap-8">
               {navLinks.map((item, i) => (
                 <motion.a
                   key={item}
@@ -350,7 +350,7 @@ export default function App() {
             <div className="flex items-center gap-4">
               <motion.a
                 href="#contacto"
-                className="btn-brutal btn-primary neo-shadow-sm hidden sm:inline-flex"
+                className="btn-brutal btn-primary neo-shadow-sm hidden-on-phone"
                 style={{ padding: "10px 24px", fontSize: "0.85rem" }}
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -361,7 +361,7 @@ export default function App() {
 
               {/* Mobile menu button */}
               <button
-                className="md:hidden flex flex-col gap-1.5 p-2"
+                className="md:hidden flex flex-col gap-1.5 px-2 py-3"
                 onClick={() => setMobileMenu(!mobileMenu)}
                 aria-label={mobileMenu ? "Cerrar menú" : "Abrir menú"}
                 aria-expanded={mobileMenu}
@@ -757,7 +757,7 @@ export default function App() {
               CONTACTO
             </h2>
 
-            <div className="grid md:grid-cols-2 gap-4 md:gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 [&>*]:min-w-0">
               {/* Left column */}
               <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
                 {contactInfo.map((item, i) => (
@@ -924,7 +924,7 @@ export default function App() {
                     display: "block",
                     width: "100%",
                     textAlign: "center",
-                    padding: "18px 24px",
+                    padding: "18px 12px", whiteSpace: "normal",
                     fontSize: "1.05rem",
                   }}
                   aria-label="Escribinos por WhatsApp al 280 429 0520"
